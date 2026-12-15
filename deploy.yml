@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: cont1
-        image: shubhamkamle/ib-image
+        image: shubhamkamle/mb-image
 ---
 apiVersion: v1
 kind: Service
